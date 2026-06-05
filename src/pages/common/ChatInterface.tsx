@@ -50,9 +50,11 @@ const ChatInterface: React.FC = () => {
     }, [messages]);
     */
 
+    /*
     const scrollToBottom = () => {
         messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
     };
+    */
 
     const fetchContacts = async () => {
         try {

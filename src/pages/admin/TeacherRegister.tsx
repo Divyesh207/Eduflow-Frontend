@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import api from "../../api/axios";
-import { UserPlus, Trash2, Search, Eye, EyeOff, Copy, Check, KeyRound, BookOpen, X, Users } from 'lucide-react';
+import { UserPlus, Trash2, Search, Eye, EyeOff, Copy, Check, KeyRound, BookOpen } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import GlassCard from '../../components/GlassCard';
 import Skeleton from '../../components/Skeleton';
